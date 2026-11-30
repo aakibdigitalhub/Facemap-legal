@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FaceMap</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="FaceMap logo" />
+        <span class="brand-name">FaceMap</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a class="active" href="privacypolicy.html">Privacy Policy</a>
+        <a href="termsofservice.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-card">
+      <span class="badge">Privacy First · Offline Only</span>
+      <h1>Privacy Policy — FaceMap</h1>
+      <p class="meta">Last updated: November 30, 2026 · Package: <code>com.faceshape.aakib</code></p>
+
+      <p>
+        How <strong>FaceMap: Face Shape &amp; Hair AI</strong> (<code>com.faceshape.aakib</code>) handles and protects your data.
+      </p>
+
+      <h2>1. Overview</h2>
+      <p>
+        FaceMap is developed and operated by <strong>Aakib</strong> ("we", "us", or "our").
+      </p>
+      <p>
+        FaceMap is an offline-first face-shape and facial-proportion analysis app. It measures your face using an
+        on-device 468-point face mesh, classifies your face shape, computes a geometry-based
+        <strong>Face Balance Score</strong>, and recommends hairstyles, beards, and glasses tailored to your proportions.
+      </p>
+      <p>
+        This policy explains exactly what data the app touches, how it works on your device, and what it deliberately
+        never collects or transmits. It is written to match the app's actual behavior.
+      </p>
+
+      <h2>2. What FaceMap Processes (On-Device Only)</h2>
+      <ul>
+        <li>
+          <strong>Camera photo / picked photo:</strong> Used strictly to detect your 468-point face mesh and compute
+          facial measurements. Never uploaded or transmitted off your device.
+        </li>
+        <li>
+          <strong>Face measurements &amp; Face Balance Score:</strong> Numeric geometric ratios (forehead, cheekbone, jaw,
+          elongation, gonion jaw angle, symmetry, and facial thirds) used to classify your face shape and personalize
+          recommendations. Never leaves your device.
+        </li>
+        <li>
+          <strong>Scan thumbnail:</strong> Shown privately in your local scan History list (if saved). Never leaves your device.
+        </li>
+        <li>
+          <strong>Onboarding &amp; style preferences:</strong> Answers such as gender preference, hair length, styling goals,
+          and saved/liked styles used to sort recommendations. Never leaves your device.
+        </li>
+        <li>
+          <strong>Monthly / trim reminder preference:</strong> Used locally via Android WorkManager to schedule optional
+          grooming reminder notifications. Never leaves your device.
+        </li>
+      </ul>
+      <div class="callout">
+        All of the above are computed and stored <strong>only on your device</strong> using Android's private Room database
+        (<code>facemap.db</code>) and DataStore preferences. FaceMap has no backend server, no user database, and no way to
+        access your photos or scan history remotely.
+      </div>
+
+      <h2>3. What We Do Not Collect</h2>
+      <ul>
+        <li>
+          <strong>No account or personal details:</strong> No name, email address, phone number, or login is required or
+          collected. <em>(If you enter a first name during onboarding to personalize your home greeting, it stays strictly in local device preferences.)</em>
+        </li>
+        <li>
+          <strong>No advertising identifiers &amp; no ads:</strong> No AdMob, no advertising ID (<code>AD_ID</code>), and no ad SDKs exist in the app.
+        </li>
+        <li>
+          <strong>No analytics or crash-tracking SDKs:</strong> FaceMap does not include Firebase Analytics, Mixpanel,
+          Facebook SDK, or third-party behavioral tracking SDKs.
+        </li>
+        <li>
+          <strong>No contacts, location, microphone, or broad storage access:</strong> FaceMap uses Android's system Photo
+          Picker (<code>GetContent</code>), granting temporary access only to the single photo you choose.
+        </li>
+        <li>
+          <strong>No biometric identity templates:</strong> Facial landmark measurements describe geometric proportions for
+          grooming and styling only; they are never used to identify or authenticate individuals and are never stored on any remote server.
+        </li>
+      </ul>
+
+      <h2>4. Where Your Data Lives</h2>
+      <p>
+        Everything FaceMap stores — scan history, local thumbnails, measurements, and preferences — lives inside your
+        device's private application sandbox (<code>facemap.db</code> and DataStore).
+      </p>
+      <p>
+        FaceMap explicitly sets <code>android:allowBackup="false"</code> in <code>AndroidManifest.xml</code>, disabling
+        automatic Android cloud backups and device transfers so scan history never silently syncs to the cloud.
+        Uninstalling FaceMap removes all stored app data completely.
+      </p>
+
+      <h2>5. Permissions We Ask For</h2>
+      <ul>
+        <li>
+          <strong>Camera (<code>CAMERA</code>):</strong> Used to capture live camera frames for real-time face landmark
+          scanning. Only active while you are on the scanner screen.
+        </li>
+        <li>
+          <strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional on Android 13+; requested only if you
+          enable monthly or trim reminders in Settings.
+        </li>
+      </ul>
+      <p>FaceMap does not request contacts, location, microphone, or broad media-library permissions.</p>
+
+      <h2>6. Purchases &amp; Billing Data</h2>
+      <p>
+        FaceMap offers an optional <strong>FaceMap Pro</strong> upgrade (either a <strong>Weekly</strong> auto-renewing
+        subscription <code>premium_weekly</code> or a one-time <strong>Lifetime</strong> unlock
+        <code>premium_lifetime</code>) processed directly through <strong>Google Play Billing</strong>
+        (<code>com.android.billingclient</code>).
+      </p>
+      <ul>
+        <li>Google Play handles all payment credentials, cards, UPI, and receipts directly under Google's Privacy Policy and Terms.</li>
+        <li>FaceMap never sees or stores your card number, UPI ID, billing address, or Google Account password.</li>
+        <li>Entitlement verification and purchase acknowledgment happen locally through Google Play Services on your device.</li>
+      </ul>
+
+      <h2>7. Third-Party Services Included in the App</h2>
+      <ul>
+        <li>
+          <strong>Google ML Kit Face Mesh:</strong> Runs 100% on-device using models bundled inside the app at install time.
+          Your photos and facial landmarks are processed locally and never uploaded to Google or any remote server.
+        </li>
+        <li>
+          <strong>Google Play Billing:</strong> Used solely to process optional Pro subscriptions and lifetime purchases.
+        </li>
+      </ul>
+
+      <h2>8. Your Controls &amp; Data Deletion</h2>
+      <p>You have complete control over all locally stored data:</p>
+      <ul>
+        <li><strong>Delete a single scan:</strong> Delete any saved scan entry directly from the <strong>History</strong> screen.</li>
+        <li>
+          <strong>Delete all data immediately:</strong> Go to <strong>Settings → Delete all my data</strong> to permanently
+          erase all cached scans, thumbnails, measurements, and preferences from local storage.
+        </li>
+        <li>
+          <strong>Turn off reminders:</strong> Disable <strong>Monthly Reminders</strong> in <strong>Settings</strong> or
+          revoke notification permission in Android Settings.
+        </li>
+        <li>
+          <strong>Uninstall:</strong> Uninstalling FaceMap permanently deletes the private app directory and local SQLite database.
+        </li>
+      </ul>
+
+      <h2>9. Children's Privacy</h2>
+      <p>
+        FaceMap is intended for users aged <strong>18 and over</strong> (and not directed at children under 13). Because
+        the app works offline and collects no personal information or photos on external servers, no personal data from
+        minors is collected or retained by us.
+      </p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time as FaceMap evolves. The <strong>Last updated</strong> date at
+        the top of this page reflects the latest revision.
+      </p>
+
+      <h2>11. Contact</h2>
+      <p>If you have questions about this Privacy Policy or FaceMap's data practices, please contact:</p>
+      <ul>
+        <li><strong>Developer:</strong> Aakib (FaceMap)</li>
+        <li><strong>Email:</strong> <a href="mailto:mrmasum643@gmail.com">mrmasum643@gmail.com</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 FaceMap · <a href="termsofservice.html">Terms of Service</a>
+  </footer>
+</body>
+</html>
